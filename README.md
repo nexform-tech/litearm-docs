@@ -129,8 +129,3 @@ Agent integrations:
 The same organisation publishes the W1 wheeled mobile robot (`w1-*`) and the
 LiteGrip gripper (`litegrip-*`). See the
 [nexform-tech organisation](https://github.com/nexform-tech) for the full list.
-
-## License
-
-Copyright © 2026 NEXFORM ROBOTICS. Licensed under the
-[Apache License 2.0](LICENSE).
