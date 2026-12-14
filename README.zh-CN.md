@@ -112,8 +112,3 @@ ROS：
 同一组织下还有 W1 轮式移动机器人（`w1-*`）和 LiteGrip 夹爪（`litegrip-*`）
 两个系列，完整列表见
 [nexform-tech 组织](https://github.com/nexform-tech)。
-
-## 许可证
-
-Copyright © 2026 NEXFORM ROBOTICS，采用
-[Apache License 2.0](LICENSE) 许可。
